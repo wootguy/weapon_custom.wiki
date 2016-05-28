@@ -10,8 +10,8 @@ _____________________________ |
 **Next Effect**<br><sup>_weapon_custom_effect_</sup> | Effect to trigger after the **Delay** of this effect.
 **Decal**<br><sup>_integer_</sup> | Decal to apply to the nearest surface. If there are no surfaces within 32 units of the effect, then no decal is applied.
 **Sounds**<br><sup>_List of weapon_custom_sounds_</sup> | Sounds to play when this effect is activated. Chosen randomly.
-**Blood Stream Power**<br><sup>_integer_</sup> | Speed of the bloodstream. 0 disables the effect. See [[TE_BLOODSTREAM|TE_BLOODSTREAM]] for a demonstration.
-**Explosion Style**<br><sup>_integer_</sup> | Style of the sprite-based explosion. Demonstrations:<br>* **Sprite (+ Particles)** = [[TE_EXPLOSION|TE_EXPLOSION]]<br>* **Disk** = [[TE_BEAMDISK|TE_BEAMDISK]]<br>* **Cylinder** = [[TE_BEAMCYLINDER|TE_BEAMCYLINDER]]<br>* **Torus** = [[TE_BEAMTORUS|TE_BEAMTORUS]]
+**Blood Stream Power**<br><sup>_integer_</sup> | Speed of the bloodstream. 0 disables the effect. See [TE_BLOODSTREAM](https://github.com/SamVanheer/SC_Angelscript/wiki/TE_BLOODSTREAM) for a demonstration.
+**Explosion Style**<br><sup>_integer_</sup> | Style of the sprite-based explosion. Demonstrations:<br>* **Sprite (+ Particles)** = [TE_EXPLOSION](https://github.com/SamVanheer/SC_Angelscript/wiki/TE_EXPLOSION)<br>* **Disk** = [TE_BEAMDISK](https://github.com/SamVanheer/SC_Angelscript/wiki/TE_BEAMDISK)<br>* **Cylinder** = [TE_BEAMCYLINDER](https://github.com/SamVanheer/SC_Angelscript/wiki/TE_BEAMCYLINDER)<br>* **Torus** = [TE_BEAMTORUS](https://github.com/SamVanheer/SC_Angelscript/wiki/TE_BEAMTORUS)
 **Explosion Damage Radius**<br><sup>_float_</sup> | Radius in units of the damage sphere. Damage is scaled based on how far away you are from the center of the explosion.
 **Explosion Damage**<br><sup>_float_</sup> | Damage inflicted at the center of the explosion sphere.
 **Explosion Damage Type**<br><sup>_integer_</sup> | Damage type of the explosion.
@@ -22,7 +22,7 @@ _____________________________ |
 **Explosion Sprite Scale**<br><sup>_float_</sup> | Size of the explosion sprite. Has no effect if **Explosion Style** is not set to **Sprite (+ particles)**
 **Explosion Sprite FPS**<br><sup>_float_</sup> | Frame rate of the explosion sprite. Has no effect if **Explosion Style** is not set to **Sprite (+ particles)**
 **Explosion Water Sprite**<br><sup>_string_</sup> | Sprite to display when the effect spawns in water (optional).
-**Explosion Smoke Sprite**<br><sup>_string_</sup> | Sprite to display using the [[TE_SMOKE|TE_SMOKE]] effect. Plays in addition to the primary explosion sprite.
+**Explosion Smoke Sprite**<br><sup>_string_</sup> | Sprite to display using the [TE_SMOKE](https://github.com/SamVanheer/SC_Angelscript/wiki/TE_SMOKE) effect. Plays in addition to the primary explosion sprite.
 **Explosion Smoke Scale**<br><sup>_float_</sup> | Size of the explosion smoke sprite.
 **Explosion Smoke FPS**<br><sup>_float_</sup> | Frame rate of the explosion smoke sprite.
 **Explosion Smoke Delay**<br><sup>_float_</sup> | Time to wait before spawning the smoke effect, after the explosion has started.
@@ -53,22 +53,22 @@ _____________________________ |
 **Particle Sprite**<br><sup>_string_</sup> | Sprite used to display particles.
 **Particle Scale**<br><sup>_integer_</sup> | Size of the particles.
 **Particle Speed**<br><sup>_integer_</sup> | Initial speed of the particles.
-**Tracers**<br><sup>_integer_</sup> | Number of tracers to spawn. Tracers are shot out in the opposite direction of the impact surface. See[[TE_STREAK_SPLASH|TE_STREAK_SPLASH]] for an example.
-**Tracer Color**<br><sup>_integer_</sup> | Color of the tracers. This is an index into an [Engine-defined palette](Temporary-Entities#engine-pallete-2).
+**Tracers**<br><sup>_integer_</sup> | Number of tracers to spawn. Tracers are shot out in the opposite direction of the impact surface. See [TE_STREAK_SPLASH](https://github.com/SamVanheer/SC_Angelscript/wiki/TE_STREAK_SPLASH) for an example.
+**Tracer Color**<br><sup>_integer_</sup> | Color of the tracers. This is an index into an [Engine-defined palette](https://github.com/SamVanheer/SC_Angelscript/wiki/Temporary-Entities#engine-pallete-2).
 **Tracer Speed**<br><sup>_integer_</sup> | Initial speed of the tracers.
 **Tracer Randomness**<br><sup>_float_</sup> | Amount to randomize the speed and direction of each tracer.
-**Glow Sprite**<br><sup>_string_</sup> | Sprite to spawn using the [[TE_GLOWSPRITE|TE_GLOWSPRITE]] effect.
+**Glow Sprite**<br><sup>_string_</sup> | Sprite to spawn using the [TE_GLOWSPRITE](https://github.com/SamVanheer/SC_Angelscript/wiki/TE_GLOWSPRITE) effect.
 **Glow Sprite Scale**<br><sup>_integer_</sup> | Size of the glow sprite (scale = value*0.1).
 **Glow Sprite Life**<br><sup>_string_</sup> | Time to wait before the glow sprite fades out (seconds*0.1).
 **Glow Sprite Opacity**<br><sup>_integer_</sup> | Initial opacity of the glow sprite.
-**Spray Count**<br><sup>_integer_</sup> | Number of spray sprites to spawn. These sprites are shot out in the opposite direction of the impact surface. See [[TE_SPRITE_SPRAY|TE_SPRITE_SPRAY]] for an example.
+**Spray Count**<br><sup>_integer_</sup> | Number of spray sprites to spawn. These sprites are shot out in the opposite direction of the impact surface. See [TE_SPRITE_SPRAY](https://github.com/SamVanheer/SC_Angelscript/wiki/TE_SPRITE_SPRAY) for an example.
 **Spray Sprite**<br><sup>_string_</sup> | Sprite to display for the spray effect.
 **Spray Speed**<br><sup>_integer_</sup> | Initial speed of the sprayed sprites.
 **Spray Randomness**<br><sup>_integer_</sup> | Amount to randomize speed and direction of each sprayed sprite.
 **Particle Burst Duration**<br><sup>_integer_</sup> | Speed and life time of the particle burst effect (**Quake Particle Burst**).
 **Particle Burst Radius**<br><sup>_integer_</sup> | Size of the particle burst effect.
 **Particle Burst Color Index**<br><sup>_integer_</sup> | Color of the particle burst effect. This is an index into an [Engine-defined palette](Temporary-Entities#engine-pallete-1).
-**Implosion Tracer Count**<br><sup>_integer_</sup> | Number of tracers to spawn for the [[TE_IMPOSION|TE_IMPLOSION]] effect.
+**Implosion Tracer Count**<br><sup>_integer_</sup> | Number of tracers to spawn for the [TE_IMPOSION](https://github.com/SamVanheer/SC_Angelscript/wiki/TE_IMPLOSION) effect.
 **Implosion Radius**<br><sup>_integer_</sup> | Size of the implosion effect.
 **Implosion Duration**<br><sup>_integer_</sup> | Speed of the implosion effect. This also affects the length of each tracer.
 **Shake Radius**<br><sup>_float_</sup> | Players within this distance will have their screens shaked. 0 disables the effect.
@@ -83,13 +83,13 @@ _____________________________ |
 :---: | --- | ---
  | ___________________ | 
 **1** | Explosion | Enables the explosion effect.
-**2** | Armor Ricochet | Spawns a [[TE_ARMOR_RICOCHET|TE_ARMOR_RICOCHET]].
-**4** | Sparks | Spawns [[TE_SPARKS|TE_SPARKS]].
+**2** | Armor Ricochet | Spawns a [TE_ARMOR_RICOCHET](https://github.com/SamVanheer/SC_Angelscript/wiki/TE_ARMOR_RICOCHET).
+**4** | Sparks | Spawns [TE_SPARKS](https://github.com/SamVanheer/SC_Angelscript/wiki/TE_SPARKS).
 **8** | Dynamic Lights | Enables dynamic lights.
 **16** | Bubbles Outside Water | Will spawn bubbles even if the effect is not in water.
-**32** | Gunshot Ricochet | Applies decals with [[TE_GUNSHOTDECAL|TE_GUNSHOTDECAL]]. Note that this effect will not occur if there are no surfaces in range (32 units).
-**64** | Quake Explosion | Spawns a [[TE_TAREXPLOSION|TE_TAREXPLOSION]].
-**128** | Quake Explosion 2 | Spawns a [[TE_EXPLOSION2|TE_EXPLOSION2]].
-**256** | Quake Particle Burst | Spawns a [[TE_PARTICLEBURST|TE_PARTICLEBURST]].
-**512** | Quake Lava Splash | Spawns a [[TE_LAVASPLASH|TE_LAVASPLASH]].
-**1024** | Quake Teleport | Spawns a [[TE_TELEPORT|TE_TELEPORT]].
+**32** | Gunshot Ricochet | Applies decals with [TE_GUNSHOTDECAL](https://github.com/SamVanheer/SC_Angelscript/wiki/TE_GUNSHOTDECAL). Note that this effect will not occur if there are no surfaces in range (32 units).
+**64** | Quake Explosion | Spawns a [TE_TAREXPLOSION](https://github.com/SamVanheer/SC_Angelscript/wiki/TE_TAREXPLOSION).
+**128** | Quake Explosion 2 | Spawns a [TE_EXPLOSION2](https://github.com/SamVanheer/SC_Angelscript/wiki/TE_EXPLOSION2).
+**256** | Quake Particle Burst | Spawns a [TE_PARTICLEBURST](https://github.com/SamVanheer/SC_Angelscript/wiki/TE_PARTICLEBURST).
+**512** | Quake Lava Splash | Spawns a [TE_LAVASPLASH](https://github.com/SamVanheer/SC_Angelscript/wiki/TE_LAVASPLASH).
+**1024** | Quake Teleport | Spawns a [TE_TELEPORT](https://github.com/SamVanheer/SC_Angelscript/wiki/TE_TELEPORT).

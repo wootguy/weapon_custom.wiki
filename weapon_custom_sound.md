@@ -8,7 +8,7 @@ _____________________________ |
 **Name**<br><sup>_string_</sup> | Name of the entity. Use this for keyvalues that are of type _weapon_custom_sound_.
 **Delay**<br><sup>_float_</sup> | Time to wait before playing the sound.
 **Sound File**<br><sup>_string_</sup> | Sound file to play.
-**Sound Channel**<br><sup>_integer_</sup> | Sound channel to play on. If your sound is being cut off by some other sound (or if you want that to happen), then you'll want to change this. Note that other player sounds share these channels. For instance: **Item** is used for item pickup sounds and **Body** is used for footsteps sounds.
+**Sound Channel**<br><sup>_integer_</sup> | Sound channel to play on. If your sound is being cut off by some other sound (or if you want that to happen), then you'll want to change this. See [Solokiller's SoundSystem page](https://github.com/SamVanheer/SC_Angelscript/wiki/SoundSystem#sound_channel) for more info.
 **Play Mode**<br><sup>_integer_</sup> | Use this to force sounds to loop or play once.
 **Radius**<br><sup>_integer_</sup> | The same type of radius options used with ambient_generic. There is one new one (**Very Large**) which is used for all of the Half-Life explosions. I'm not sure why this one is missing from ambient_generic.
 **Volume**<br><sup>_integer_</sup> | Volume of the sound, given as a whole-number percentage.

@@ -8,6 +8,7 @@ _____________________________ |
 **Name**<br><sup>_string_</sup> | Name of the entity (not the name of the weapon).
 **Weapon Class**<br><sup>_string_</sup> | Name of your weapon. This is the new entity you'll place in your map or cfg.
 **Clip Size**<br><sup>_integer_</sup> | Amount of ammo held in the primary clip.
+**Default Ammo**<br><sup>_integer_</sup> | Amount of ammo to put in the clip when the weapon is first picked up. For weapons without a clip, this will be the starting ammo. Set to -1 to start with a full clip (or full ammo if no clip is used).
 **Primary Fire**<br><sup>_weapon_custom_shoot_</sup> | Primary fire shoot settings.
 **Primary Alternate Fire**<br><sup>_weapon_custom_shoot_</sup> | Primary alternate fire shoot settings.
 **Primary Empty Sound**<br><sup>_weapon_custom_sound_</sup> | Sound played when attempting to fire without ammo or under water.

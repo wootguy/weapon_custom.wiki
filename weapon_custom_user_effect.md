@@ -29,7 +29,7 @@ _____________________________ |
 **Fade Color**<br><sup>_Color_</sup> | Color and opacity of the screen fade.
 **Fade Hold Time**<br><sup>_float_</sup> | Screen fade hold time.
 **Fade Duration**<br><sup>_float_</sup> | Screen fade time.
-**Player Sprites Count**<br><sup>_integer_</sup> | Number of sprites to spawn inside the player's collision box. See [[TE_PLAYERSPRITES|TE_PLAYERSPRITES]] for an example.
+**Player Sprites Count**<br><sup>_integer_</sup> | Number of sprites to spawn inside the player's collision box. See [TE_PLAYERSPRITES](https://github.com/SamVanheer/SC_Angelscript/wiki/TE_PLAYERSPRITES) for an example.
 **Player Sprites Sprite**<br><sup>_integer_</sup> | Sprite to display for the player sprites effect.
 **Player Sprites Frequency**<br><sup>_float_</sup> | Repeat delay for the player sprites effect.
 **Player Sprites Duration**<br><sup>_float_</sup> | Time before stopping the player sprites effect.

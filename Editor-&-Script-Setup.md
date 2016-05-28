@@ -6,7 +6,7 @@ For either editor, go to **Tools** -> **Options** -> **Game Configurations / Gam
 
 Hammer | JackHammer
 --- | ---
-![hammer setup](https://github.com/wootguy/WeaponCustom/blob/master/docs/hammer_setup.png) | ![jackhammer setup](https://github.com/wootguy/WeaponCustom/blob/master/docs/jack_setup.png)
+![hammer setup](https://github.com/wootguy/weapon_custom/blob/master/docs/hammer_setup.png) | ![jackhammer setup](https://github.com/wootguy/weapon_custom/blob/master/docs/jack_setup.png)
 
 The file you need to add is "**svencoop_addon/scripts/maps/weapon_custom/weapon_custom.fgd**"
 

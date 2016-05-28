@@ -10,11 +10,11 @@ Next, create a new entity with the class name of "weapon_best" (or whatever you 
 
 Now compile and run your map. If you placed your weapon as an entity, you should see the Half-Life MP5 on the ground. That's the default model for custom weapons. Go and pick up your weapon. You should see some confusing graphics in your 4th weapon slot.
 
-![HUD error](https://github.com/wootguy/WeaponCustom/blob/master/docs/hud_error.jpg)
+![HUD error](https://github.com/wootguy/weapon_custom/blob/master/docs/hud_error.jpg)
 
 This means that the HUD file for the weapon is missing. I don't want to bother creating brand new sprites for this weapon, so let's just copy the MP5 HUD file instead. First, make a new folder in "svencoop_addon/sprites" called "weapon_custom". Then, copy "svencoop/sprites/hl_weapons/weapon_hlmp5.txt" into this new folder, but rename it to "weapon_best.txt". Finally, restart your map.
 
-![HUD OK](https://github.com/wootguy/WeaponCustom/blob/master/docs/hud_ok.jpg)
+![HUD OK](https://github.com/wootguy/weapon_custom/blob/master/docs/hud_ok.jpg)
 
 Much better. Now, how did the weapon know to use that text file?
 
@@ -32,7 +32,7 @@ We're going to need some targets to shoot at, too. Go ahead and place a scientis
 
 It's not much to get excited about. There's no shoot sound, the animation is wrong, and I don't think this guy knows how to hold a rifle:
 
-![Bad gun hold](https://github.com/wootguy/WeaponCustom/blob/master/docs/bad_gun_hold.jpg)
+![Bad gun hold](https://github.com/wootguy/weapon_custom/blob/master/docs/bad_gun_hold.jpg)
 
 Did you try shooting the scientist? I didn't see any blood for all the pain he appeared to be in. This gun might as well be shooting candy <sub>(tutorial on that later)</sub>.
 
@@ -48,7 +48,7 @@ Anyway, let's keep it simple and write in a list of sound files instead of creat
 
 It looks like the idle animation is playing when we shoot a bullet. Let's open up the model in [Solokiller's wonderful Model Viewer](http://forums.svencoop.com/showthread.php/43768-Half-Life-Model-Viewer-2-0-Beta?p=519362&viewfull=1#post519362) to see what we're dealing with. The file we want to open is "svencoop/models/hl/v_9mmar.mdl". Once opened, click on the "Sequences" tab and take a look at list of animations.
 
-![MDL viewer](https://github.com/wootguy/WeaponCustom/blob/master/docs/mdl_viewer.jpg)
+![MDL viewer](https://github.com/wootguy/weapon_custom/blob/master/docs/mdl_viewer.jpg)
 
 What we're looking for is the "Sequence Number" of the shooting animation. As you can see, there are 3 shoot animations (shoot_1, shoot_2, and shoot_3). Make a list of each of these animation indexes and write that into the **Shoot Animations** keyvalue in your weapon_custom_bullet entity. In this case, the value should be:<br>
 "**5;6;7**"
@@ -63,7 +63,7 @@ What good is a weapon that doesn't deal any damage? Find the **Damage** keyvalue
 
 ...and with that, it's time to compile and test again.
 
-![better gun](https://github.com/wootguy/WeaponCustom/blob/master/docs/good_gun.jpg)
+![better gun](https://github.com/wootguy/weapon_custom/blob/master/docs/good_gun.jpg)
 
 Now it feels like a real gun, and also kind of like a fire hose.
 

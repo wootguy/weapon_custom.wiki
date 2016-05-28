@@ -21,7 +21,6 @@ _____________________________ |
 **Secondary Ammo Type**<br><sup>_string_</sup> | Ammo type used for secondary fire.
 **Secondary Ammo Regen Time**<br><sup>_float_</sup> | Time in seconds for secondary ammo to regenerate.
 **Secondary Ammo Regen Amount**<br><sup>_float_</sup> | Ammout of secondary ammo regenerated at each interval.
-**Secondary Ammo Regen Amount**<br><sup>_float_</sup> | Ammout of secondary ammo regenerated at each interval.
 **Tertiary Action**<br><sup>_integer_</sup> | What to do when the tertiary fire button is pressed.
 **Tertiary Fire**<br><sup>_weapon_custom_shoot_</sup> | Tertiary fire shoot settings.
 **Tertiary Empty Sound**<br><sup>_weapon_custom_sound_</sup> | Sound played when attempting to fire without ammo or under water.

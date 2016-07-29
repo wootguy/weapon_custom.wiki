@@ -24,7 +24,7 @@ If you look at your weapon_custom entity, you will see a keyvalue labelled **HUD
 
 Now that the HUD problem is solved, we need to define what this weapon can do. Right now, literally nothing happens when you press any of the attack buttons. This is because we haven't hooked up any [[shoot entities|Shoot Entities]] to this weapon. We need at least one of those to have any fun.
 
-To keep things simple, we'll use [[weapon_custom_bullet|weapon_custom_bullet]] as this weapon's primary fire. Create one and give it a name. I've called mine "best_primary". Next, copy this name into the **Primary Fire** keyvalue of you weapon custom entity. 
+To keep things simple, we'll use [[weapon_custom_bullet|weapon_custom_bullet]] as this weapon's primary fire. Create one and give it a name. I've called mine "best_primary". Next, copy this name into the **Primary Fire** keyvalue of your weapon custom entity. 
 
 We're going to need some targets to shoot at, too. Go ahead and place a scientist somewhere in your map. A func_breakable or two would be nice as well. After you've done that, compile and test.
 

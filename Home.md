@@ -4,8 +4,7 @@ The goal of this project is to allow mappers with no scripting experience to mak
 * [[Editor & Script Setup|Editor & Script Setup]]
 * [[Your First Weapon|Your First Weapon]]
 
-<br>
-## Entity References:
+### Entity References:
 General:
 * [[weapon_custom|weapon_custom]]
 * [[weapon_custom_ammo|weapon_custom_ammo]]
@@ -23,7 +22,6 @@ Custom effects:
 
 See the [[Value Types|Value Types]] page for an explanation of each type of keyvalue.
 
-<br>
 ## Example Map
 This map contains 28 weapons for you to experiment with and tweak. Most of the default weapons have been accurately recreated, and the tutorial gun (weapon_best) is also included in case you had trouble getting it to work. Use these as a template for your new weapons.
 

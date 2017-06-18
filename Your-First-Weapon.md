@@ -34,9 +34,9 @@ It's not much to get excited about. There's no shoot sound, the animation is wro
 
 ![Bad gun hold](https://github.com/wootguy/weapon_custom/blob/master/docs/bad_gun_hold.jpg)
 
-Did you try shooting the scientist? I didn't see any blood for all the pain he appeared to be in. This gun might as well be shooting candy <sub>(tutorial on that later)</sub>.
+Did you try shooting the scientist? I didn't see any blood for all the pain he appeared to be in. This gun is worthless!
 
-We've got a lot of problems here, so let's start from the top:
+We've got a lot of problems here, so let's get started:
 
 #### 1. No sounds
 This one should be pretty straight-forward. We just need to fill out the **Shoot Sounds** keyvalue on our weapon_custom_bullet entity. If you look at the [[entity reference|Shoot Entities#shared-keyvalues]] for this keyvalue, you'll see that the value type is _List of weapon_custom_sounds_. If you then look at the [[Value Types|Value Types]] page, you'll see that this is an [[Entity Reference|Value-Types#entity-reference-types]] type, combined with the "**List of ______s**" [[Type Modifier|Value-Types#type-modifiers]]. Maybe this was a bit too much information, but now you know where to look if you forget how this type of keyvalue works. 
@@ -96,5 +96,4 @@ Speaking of reloading, you'll need to set up the following keyvalues or else you
 * **Reload Animation**
 * **Reload Time**
 
-<br>
 ### _~ Congratulations, you've made your first custom weapon. ~_

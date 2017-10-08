@@ -29,4 +29,4 @@ There is a single button that triggers the spore explode effect. This is just to
 
 You will need halflife.wad in your editor's WAD list in order to see the textures. The included lights.rad is a one-liner that you can add onto your own file. You could also just put a bright light entity into the map (it's not like this map was meant to look pretty).
 
-The files are included in the release package, which you [can find here](https://github.com/wootguy/weapon_custom/releases/tag/v1).
+The files are included in the release package, which you [can find here](https://github.com/wootguy/weapon_custom/releases/).

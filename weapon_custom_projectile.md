@@ -35,6 +35,7 @@ ________________________________ |
 **Projectile Follow Radius**<br><sup>_float_</sup> | If **Projectile Follow Behavior** is set to **Follow Nearby Enemies**, then enemies must be within this radius for them to be targeted.
 **Projectile Follow Turn Angle**<br><sup>_float_</sup> | If the projectile is set to follow something, then the projectile turning radius will be limited to this value.
 **Projectile Follow Delay + Dur. + Freq.**<br><sup>_3 floats_</sup> | If **Projectile Follow Behavior** is set to **Follow Crosshairs**, then these 3 values are applied as follows:<br>**Delay** = The time before the projectile begins following after the shot is fired.<br>**Duration** = The time until the projectile will stop following.<br>**Frequency** = The delay between follow updates, which impacts turning speed and server performance.
+**Projectile Trail Sprite**<br><sup>_string_</sup> | If set, a beam trail is added to the projectile using this sprite.
 **Projectile Trail Life**<br><sup>_integer_</sup> | Life time of the trail (Seconds*0.1).
 **Projectile Trail Width**<br><sup>_integer_</sup> | Size of the trail.
 **Projectile Trail Color**<br><sup>_Color_</sup> | Color and opacity of the trail.

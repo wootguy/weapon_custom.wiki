@@ -11,4 +11,5 @@ _____________________________ |
 **Bullet Decal**<br><sup>_integer_</sup> | Impact decal shown on solid surfaces.
 **Bullet Impact World Effect**<br><sup>_weapon_custom_effect_</sup> | Effect spawned when a bullet hits a solid surface.
 **Bullet Impact Monster Effect**<br><sup>_weapon_custom_effect_</sup> | Effect spawned when a bullet hits a monster.
+
 See the [[Shoot Entities|Shoot Entities#common-keyvalues]] page for the common keyvalues and flags that this entity uses.

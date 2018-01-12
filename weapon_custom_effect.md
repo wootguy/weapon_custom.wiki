@@ -47,7 +47,6 @@ _____________________________ |
 **Gib Randomness**<br><sup>_integer_</sup> | Amount to randomize the speed and direction of each gib.
 **Gib Model/Sprite**<br><sup>_string_</sup> | Model or sprite to use for gibs. When using a model, a random body is selected for each gib.
 **Gib Material**<br><sup>_integer_</sup> | Bounce sounds for the gibs. This works the same as with func_breakable. Choosing **Glass** will cause the models to render at 50% opacity.
-**Gib Material**<br><sup>_integer_</sup> | Bounce sounds for the gibs. This works the same as with func_breakable. Glass gibs also cause the models to render at 50% opacity.
 **Gib Effects**<br><sup>_integer_</sup> | Adds smoke trails or transparency to gibs.
 **Particle Count**<br><sup>_integer_</sup> | Number of sprite-based particles to spawn. Particles are shot out in the opposite direction of the impact surface.
 **Particle Sprite**<br><sup>_string_</sup> | Sprite used to display particles.

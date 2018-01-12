@@ -1,7 +1,7 @@
 The goal of this project is to allow mappers with no scripting experience to make cool new weapons, or just tweak the existing ones. There are 9 entities, 34 flags, and 356 keyvalues to learn, so you may want to start with a tutorial or just experiment with the example map.
 
 ## Tutorials:
-* [[Editor & Script Setup|Editor & Script Setup]]
+* [[Editor & Script Setup|https://github.com/wootguy/weapon_custom/wiki/Editor-&-Script-Setup]]
 * [[Your First Weapon|Your First Weapon]]
 
 ### Entity References:

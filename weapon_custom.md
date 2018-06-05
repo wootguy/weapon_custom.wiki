@@ -82,7 +82,7 @@ _____________________________ |
 **4** | No Empty Switch | Disable automatic weapon switching when no ammo is left.
 **8** | Limit In World | If there are few entity slots left, this weapon will not respawn.
 **16** | Exhaustible | Destroy weapon when ammo is depleted.
-**32** | Hide Secondary Ammo | Don't show the secondary ammo count on the HUD.
+**32** | Hide Secondary Ammo | Don't show the secondary ammo count on the HUD. Use this only when the secondary ammo type matches the primary ammo type.
 **64** | Laser Sight | Laser sight is enabled by default.
 **128** | Disable Jumping | Player can't jump while the weapon is deployed.
 **256** | Wait for Projectiles | Weapon won't reload or holster until all projectiles are dead.

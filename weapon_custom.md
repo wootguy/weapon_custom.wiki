@@ -7,20 +7,24 @@ Keyvalue<br><sup>_Value Type_</sup> | Description
 _____________________________ | 
 **Name**<br><sup>_string_</sup> | Name of the entity (not the name of the weapon).
 **Weapon Class**<br><sup>_string_</sup> | Name of your weapon. This is the new entity you'll place in your map or cfg.
-**Clip Size**<br><sup>_integer_</sup> | Amount of ammo held in the primary clip.
 **Default Ammo**<br><sup>_integer_</sup> | Amount of ammo to put in the clip when the weapon is first picked up. For weapons without a clip, this will be the starting ammo. Set to -1 to start with a full clip (or full ammo if no clip is used).
 **Primary Fire**<br><sup>_weapon_custom_shoot_</sup> | Primary fire shoot settings.
 **Primary Alternate Fire**<br><sup>_weapon_custom_shoot_</sup> | Primary alternate fire shoot settings.
 **Primary Empty Sound**<br><sup>_weapon_custom_sound_</sup> | Sound played when attempting to fire without ammo or under water.
+**Primary Clip Size**<br><sup>_integer_</sup> | Amount of ammo held in the primary clip.
 **Primary Ammo Type**<br><sup>_string_</sup> | Ammo type used for primary fire.
+**Primary Ammo Drop Class**<br><sup>_float_</sup> | Classname of entity to create when dropping primary ammo. If left blank, the smallest known ammo class is used. For example, if your weapon uses 9mm ammo, ammo_9mmclip will be the dropped ammo type.
 **Primary Ammo Regen Time**<br><sup>_float_</sup> | Time in seconds for primary ammo to regenerate.
-**Primary Ammo Regen Amount**<br><sup>_float_</sup> | Ammout of primary ammo regenerated at each interval.
+**Primary Ammo Regen Amount**<br><sup>_float_</sup> | Amount of primary ammo regenerated at each interval.
 **Secondary Action**<br><sup>_integer_</sup> | What to do when the secondary fire button is pressed.
 **Secondary Fire**<br><sup>_weapon_custom_shoot_</sup> | Secondary fire shoot settings.
 **Secondary Empty Sound**<br><sup>_weapon_custom_sound_</sup> | Sound played when attempting to fire without ammo or under water.
+**Secondary Clip Size**<br><sup>_integer_</sup> | Amount of ammo to put in the secondary clip when the weapon is first picked up.
+**Secondary Default Ammo**<br><sup>_integer_</sup> | Amount of ammo held in the secondary clip.
 **Secondary Ammo Type**<br><sup>_string_</sup> | Ammo type used for secondary fire.
+**Secondary Ammo Drop Class**<br><sup>_float_</sup> | Classname of entity to create when dropping secondary ammo. If left blank, the smallest known ammo class is used. For example, if your weapon uses 9mm ammo, ammo_9mmclip will be the dropped ammo type.
 **Secondary Ammo Regen Time**<br><sup>_float_</sup> | Time in seconds for secondary ammo to regenerate.
-**Secondary Ammo Regen Amount**<br><sup>_float_</sup> | Ammout of secondary ammo regenerated at each interval.
+**Secondary Ammo Regen Amount**<br><sup>_float_</sup> | Amount of secondary ammo regenerated at each interval.
 **Tertiary Action**<br><sup>_integer_</sup> | What to do when the tertiary fire button is pressed.
 **Tertiary Fire**<br><sup>_weapon_custom_shoot_</sup> | Tertiary fire shoot settings.
 **Tertiary Empty Sound**<br><sup>_weapon_custom_sound_</sup> | Sound played when attempting to fire without ammo or under water.
@@ -47,6 +51,11 @@ _____________________________ |
 **Reload Staged Ammo Amount**<br><sup>_integer_</sup> | Amount of ammo replenished after each load stage.
 **Reload User Effect**<br><sup>_weapon_custom_user_effect_</sup> | User effect triggered when a reload is started.
 **Reload Empty User Effect**<br><sup>_weapon_custom_user_effect_</sup> | User effect triggered when a reload is started with no ammo left in the clip.
+**Secondary Reload Mode**<br><sup>_integer_</sup> | Reload method for secondary clip.
+**Secondary Reload Time**<br><sup>_float_</sup> | Total reload time when **Secondary Reload Mode** = **Simple**.<br>Ignored when **Secondary Reload Mode** = **Effect Chain**.
+**Secondary Reload Animation**<br><sup>_integer_</sup> | Reload animation when **Secondary Reload Mode** = **Simple**.<br>Ignored when **Secondary Reload Mode** = **Effect Chain**.
+**Secondary Reload Sound**<br><sup>_weapon_custom_sound_</sup> | Reload sound when **Secondary Reload Mode** = **Simple**.<br>Ignored when **Secondary Reload Mode** = **Effect Chain**.
+**Secondary Reload User Effect**<br><sup>_weapon_custom_user_effect_</sup> | User effect triggered when a reload is started.
 **Deploy Time**<br><sup>_float_</sup> | Time in seconds for weapon deployment to finish. All weapon actions are blocked until then.
 **Deploy Animation**<br><sup>_integer_</sup> | Animation played when weapon is deployed.
 **Deploy Sound**<br><sup>_weapon_custom_sound_</sup> | Sound played when weapon is deployed.

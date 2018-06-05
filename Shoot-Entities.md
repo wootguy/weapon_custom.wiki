@@ -17,6 +17,7 @@ _____________________________ |
 **Damage Type**<br><sup>_integer_</sup> | Override default damage type.
 **Damage Type 2**<br><sup>_integer_</sup> | Additional damage type. Combines with default or overridden type.
 **Gib Mode**<br><sup>_integer_</sup> | Choose how the weapon should explode monsters.
+**Friendly Fire**<br><sup>_integer_</sup> | Enable this for PvP.
 **Shoot Sounds**<br><sup>_List of weapon_custom_sounds_</sup> | Sounds to play when firing, chosen randomly.
 **Shoot Animations**<br><sup>_List of integers_</sup> | Animations to play when firing, chosen sequentially.
 **Shoot Empty Animation**<br><sup>_integer_</sup> | Animation to play when the last shot in the clip is fired.
@@ -24,6 +25,7 @@ _____________________________ |
 **Shoot Failure Sounds**<br><sup>_List of weapon_custom_sounds_</sup> | Sounds to play when the fire is aborted (due to enabled flags). Chosen randomly.
 **Ammo Cost**<br><sup>_integer_</sup> | Amount of ammo used when a single shot is fired.
 **Cooldown**<br><sup>_float_</sup> | Time to wait (seconds) after firing a shot.
+**Cooldown On Fail/Empty**<br><sup>_float_</sup> | Time to wait (seconds) after failing to shoot (e.g. out of ammo, in water).
 **Accuracy**<br><sup>_float_</sup> | Bullet spread in degrees. 0 = perfect accuracy, 180 = worst possible.
 **Accuracy Function**<br><sup>_integer_</sup> | **Gaussian** = Bullets will mostly hit in the center of the accuracy cone.<br>**Uniform** = Any point in the accuracy cone is equally likely (combine with 180 deg accuracy for disco parties).
 **Recoil**<br><sup>_2 floats_</sup> | The minimum and maximum amount of vertical recoil. A random value is selected between these 2 values each time you shoot.

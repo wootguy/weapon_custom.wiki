@@ -8,7 +8,7 @@ Hammer | JackHammer
 --- | ---
 ![hammer setup](https://github.com/wootguy/weapon_custom/blob/master/docs/hammer_setup.png) | ![jackhammer setup](https://github.com/wootguy/weapon_custom/blob/master/docs/jack_setup.png)
 
-The file you need to add is "**svencoop_addon/scripts/maps/weapon_custom/weapon_custom.fgd**"
+The file you need to add is "**svencoop_addon/scripts/maps/weapon_custom/v4/weapon_custom.fgd**"
 
 After adding the FGD, Click OK and restart the editor. You should see 9 new entities with the prefix of "weapon_custom" in your list.
 
@@ -17,7 +17,7 @@ After adding the FGD, Click OK and restart the editor. You should see 9 new enti
 In order to use weapon_custom, you have to initialize the scripts in your own map script. To do that, create a file in the "svencoop_addon/scripts/maps/" folder named my_map_script.as and write the following into it:
 
 ```
-#include "weapon_custom/weapon_custom"
+#include "weapon_custom/v4/weapon_custom"
 
 void MapInit()
 {
@@ -42,7 +42,7 @@ Say, for example, your map is already set up for another script (like func_vehic
 This is what weapon_custom would look like merged with func_vehicle_custom:
 ```
 #include "func_vehicle_custom"
-#include "weapon_custom/weapon_custom"
+#include "weapon_custom/v4/weapon_custom"
 
 void MapInit()
 {

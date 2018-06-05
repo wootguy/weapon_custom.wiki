@@ -14,7 +14,7 @@ Keyvalue<br><sup>_Value Type_</sup> | Description
 --- | ---
 ________________________________ | 
 **Projectile Type**<br><sup>_integer_</sup> | Choose a prefab or set to custom/other to build your own type.
-**Projectile Entity**<br><sup>_string_</sup> | If **Projectile Type** is set to **Other**, then this is the class name of the entity you want to spawn.
+**Projectile Entity**<br><sup>_string_</sup> | If **Projectile Type** is set to **Other** or **Tripmine**, then this is the class name of the entity you want to spawn.
 **Projectile Speed**<br><sup>_float_</sup> | Initial velocity of the projectile.
 **Projectile Direction**<br><sup>_Vector_</sup> | Direction of the projectile, relative to the aim direction. Coordinates are given as Right, Up, and Forward units. Usually you want to set this to straight forward (0 0 1).
 **Projectile Elasticity**<br><sup>_float_</sup> | Percentage of speed reflected after hitting a surface.

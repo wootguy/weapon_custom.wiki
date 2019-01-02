@@ -42,7 +42,7 @@ Say, for example, your map is already set up for another script (like func_vehic
 This is what weapon_custom would look like merged with func_vehicle_custom:
 ```
 #include "func_vehicle_custom"
-#include "weapon_custom/v4/weapon_custom"
+#include "weapon_custom/v5/weapon_custom"
 
 void MapInit()
 {

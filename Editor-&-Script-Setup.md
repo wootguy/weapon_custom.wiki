@@ -17,7 +17,7 @@ After adding the FGD, Click OK and restart the editor. You should see 9 new enti
 In order to use weapon_custom, you have to initialize the scripts in your own map script. To do that, create a file in the "svencoop_addon/scripts/maps/" folder named my_map_script.as and write the following into it:
 
 ```
-#include "weapon_custom/v4/weapon_custom"
+#include "weapon_custom/v5/weapon_custom"
 
 void MapInit()
 {

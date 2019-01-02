@@ -8,7 +8,7 @@ Hammer | JackHammer
 --- | ---
 ![hammer setup](https://github.com/wootguy/weapon_custom/blob/master/docs/hammer_setup.png) | ![jackhammer setup](https://github.com/wootguy/weapon_custom/blob/master/docs/jack_setup.png)
 
-The file you need to add is "**svencoop_addon/scripts/maps/weapon_custom/v4/weapon_custom.fgd**"
+The file you need to add is "**svencoop_addon/scripts/maps/weapon_custom/v5/weapon_custom.fgd**"
 
 After adding the FGD, Click OK and restart the editor. You should see 9 new entities with the prefix of "weapon_custom" in your list.
 
